@@ -1,3 +1,3 @@
-let message = "welcome"
+let message = "welcome and New Message";
 
-console.log(message)
+console.log(message);
